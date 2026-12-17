@@ -14,7 +14,7 @@ const ICON = {
 const svg = (name) =>
   `<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${ICON[name]}</svg>`;
 
-const DATA_VERSION = '20261217-2';
+const DATA_VERSION = '20261217-3';
 
 const esc = (s) =>
   String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -152,7 +152,7 @@ function render(cv) {
 
 document.getElementById('export').addEventListener('click', () => window.print());
 
-fetch(`cv-data.json?v=${DATA_VERSION}`)
+fetch(`cv-data.json?v=${DATA_VERSION}`, { cache: 'no-cache' })
   .then((r) => r.json())
   .then(render)
   .catch((e) => {

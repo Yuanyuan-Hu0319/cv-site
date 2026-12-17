@@ -257,7 +257,7 @@ def add_highlighted_authors(paragraph, authors, highlight, *, size):
 
 def publication_link(pub):
     links = pub.get("links") or {}
-    url = links.get("doi") or links.get("preprint") or ""
+    url = links.get("article") or links.get("doi") or links.get("preprint") or ""
     if url and not url.startswith("http"):
         return "https://doi.org/" + url
     return url
