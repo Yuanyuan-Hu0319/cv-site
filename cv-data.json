@@ -60,6 +60,18 @@
   "awards": [
     {
       "year": "2026",
+      "text": "Selected for the Young Elite Scientists Sponsorship Program for Doctoral Students, China Association for Science and Technology (CAST)"
+    },
+    {
+      "year": "2026",
+      "text": "National Scholarship for Doctoral Students, China"
+    },
+    {
+      "year": "2026",
+      "text": "Beijing Municipal Merit Student Award"
+    },
+    {
+      "year": "2026",
       "text": "Director's Scholarship, Institute of Psychology, Chinese Academy of Sciences (Top 5 institute-wide)"
     },
     {
@@ -194,18 +206,17 @@
         }
       },
       {
-        "authors": "Bowen Hu, Tongxi Yang, Yuanyuan Hu, M. Liu, S. Tan, X. Li & Shaozheng Qin",
+        "authors": "Bowen Hu, Tongxi Yang, Yuanyuan Hu, Moyu Liu, Weiyu Hu, Shuping Tan, Xinying Li & Shaozheng Qin",
         "shortAuthors": "Bowen Hu, Tongxi Yang, Yuanyuan Hu, et al.",
         "year": "2026",
-        "title": "Neurobehavioral Profiles of Inhibitory-Control Stratify Vulnerability and Resilience under Childhood Poverty",
-        "venue": "medRxiv",
-        "info": "2026-04",
-        "metrics": "Preprint",
+        "title": "Inhibitory control neurobehavioral profiles stratify adversity-linked vulnerability under childhood poverty: a longitudinal cohort study",
+        "venue": "BMC Medicine",
         "equalContrib": false,
         "links": {
-          "doi": "10.64898/2026.04.18.26350994",
+          "doi": "10.1186/s12916-026-05452-0",
+          "article": "https://link.springer.com/article/10.1186/s12916-026-05452-0",
           "pdf": "",
-          "preprint": "https://doi.org/10.64898/2026.04.18.26350994"
+          "preprint": ""
         }
       }
     ]

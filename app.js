@@ -14,7 +14,7 @@ const ICON = {
 const svg = (name) =>
   `<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${ICON[name]}</svg>`;
 
-const DATA_VERSION = '20260923-opt-2';
+const DATA_VERSION = '20261217';
 
 const esc = (s) =>
   String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -56,7 +56,8 @@ function doiUrl(doi) {
 function pubLinks(pub) {
   const out = [];
   const L = pub.links || {};
-  if (L.doi) out.push(['link', doiUrl(L.doi), 'DOI / article']);
+  const articleHref = safeUrl(L.article) || doiUrl(L.doi);
+  if (articleHref) out.push(['link', articleHref, 'DOI / article']);
   if (L.pdf) out.push(['pdf', L.pdf, 'PDF']);
   if (L.preprint) out.push(['preprint', L.preprint, 'Preprint']);
   // Always-available fallback so every entry has a working "find it" action.
